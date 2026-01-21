@@ -1,0 +1,851 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    /* font-family: 'Poppins', sans-serif; */
+    /* font-family: 'Vina Sans', sans-serif; */
+}
+
+.parent {
+    background-image: url(./img/background.png);
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    padding: 0px;
+    margin: 0px;
+    background-size: cover;
+}
+
+.logo img {
+    margin-left: 45%;
+    margin-top: 60px;
+}
+
+.discripthion {
+    text-align: center;
+    opacity: 0.6;
+    font-size: 18px;
+    margin-top: 10px;
+
+}
+
+.buttom {
+    display: flex;
+    justify-content: center;
+}
+
+.but1 {
+    background-color: rgb(61, 174, 159);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    border-radius: 30px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 45px;
+    word-spacing: 5px;
+}
+
+.but2 {
+    background-color: rgb(70, 118, 177);
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    border-radius: 30px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+    margin-left: 10px;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 45px;
+    word-spacing: 1px;
+    word-spacing: 5px;
+    margin-left: 5%;
+}
+
+.nice {
+    font-size: 33px;
+    opacity: 0.7;
+    text-align: center;
+    margin-top: 90px;
+    font-weight: 600;
+}
+
+.lorem {
+    font-size: 16px;
+    opacity: 0.6;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.disk {
+    display: flex;
+}
+
+.pc {
+    display: flex;
+}
+
+span {
+    font-size: 23px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.info {
+    margin-left: 100px;
+    margin-top: 55px;
+    opacity: 0.7;
+    font-weight: 400;
+}
+
+.dmg {
+    display: inline-block;
+}
+
+.app {
+    text-align: center;
+    justify-content: center;
+    margin-left: 275px;
+    margin-bottom: 100px;
+    margin-left: 20%;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    letter-spacing: 1px;
+    font-size: 35px;
+}
+
+.info2 {
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    opacity: 0.7;
+    margin-top: 20px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 380px;
+    height: 380px;
+    margin: 20px;
+    transition: 0.8s ease;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.icon {
+    font-size: 8em;
+    text-align: center;
+}
+
+.info5 h3 {
+    font-size: 1.4em;
+    font-weight: 600;
+    margin: 10px;
+    opacity: 0.8;
+}
+
+.info5 {
+    text-align: center;
+}
+
+.info3 {
+    justify-content: center;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.content2 {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.card2 {
+    background-color: #fff;
+    width: 220px;
+    height: 280px;
+    margin: 20px;
+    transition: 0.8s ease;
+}
+
+.card2:hover {
+    transform: scale(1.1);
+}
+
+.icon2 {
+    font-size: 8em;
+    text-align: center;
+}
+
+.footer {
+    background-color: #eee;
+    color: #fff;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.logo2 {
+    width: 60px;
+    height: 60px;
+}
+
+.p1 {
+    font-size: 30px;
+    color: black;
+}
+
+.p2 {
+    font-size: 30px;
+    color: black;
+}
+
+.p3 {
+    font-size: 30px;
+    color: black;
+}
+
+.footer .title {
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.footer p {
+    font-size: 1.2em;
+}
+
+
+.footer .link a {
+    font-size: 2em;
+    padding: 0px;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: rgba(0, 0, 0, 0.634);
+}
+
+.footer .link a:hover {
+    color: #8f1414;
+    transition: .3s;
+}
+
+.title5 {
+    text-align: center;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.title2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+@media (max-width:1025px) {
+    .logo img {
+        margin-left: 45%;
+        margin-top: 60px;
+        width: 8%;
+    }
+
+    .title {
+        font-size: 25px;
+        width: 100vh;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .disk .pc img {
+        width: 500px;
+        height: 500px;
+    }
+
+    .disk .pc .dmg {
+        margin-right: 30%;
+
+    }
+
+    .title5 {
+        font-size: 20px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    .parent {
+        width: 110vw;
+        height: 110vh;
+        background-repeat: no-repeat;
+        padding: 0px;
+        margin: 0px;
+        background-size: cover;
+    }
+
+    .main-content h2 {
+        font-size: 1em;
+    }
+
+    .main-content h3 {
+        font-size: 1.6em;
+    }
+
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .phone img {
+        width: 80%;
+    }
+
+    .info span {
+        font-size: 25px;
+    }
+
+    .phone .info2 {
+        font-size: 15px;
+    }
+
+    .but1 {
+        font-size: 1em;
+    }
+
+    .but2 {
+        font-size: 1em;
+    }
+
+    .card {
+        background-color: #fff;
+        width: 200px;
+        height: 270px;
+        margin: 20px;
+        transition: 0.8s ease;
+    }
+
+    .card2 {
+        background-color: #fff;
+        width: 200px;
+        height: 140px;
+        margin: 20px;
+        transition: 0.8s ease;
+    }
+
+    .logo2 {
+        width: 55px;
+        height: 55px;
+    }
+
+    .footer p {
+        font-size: 1.1em;
+    }
+
+
+    .footer .link a {
+        font-size: 1.8em;
+        padding: 0px;
+        justify-content: space-between;
+        margin-left: 18px;
+        margin-right: 18px;
+        color: rgba(0, 0, 0, 0.634);
+    }
+
+    .footer .link a:hover {
+        color: #8f1414;
+        transition: .3s;
+    }
+
+    .discripthion {
+        opacity: 0.4;
+    }
+}
+
+@media (max-width:767px) {
+    .buttom {
+        flex-direction: column;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .disk .pc .dmg {
+        margin-right: 30%;
+    }
+
+    .but1 {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+    .but2 {
+        width: 50%;
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    .title {
+        font-size: 20px;
+        width: 80%;
+        justify-content: center;
+        text-align: center;
+        flex-direction: row;
+        margin-left: 10%;
+        
+    }
+    .discripthion {
+        font-size: 15px;
+    }
+
+    .nice {
+        font-size: 25px;
+    }
+    .lorem {
+        font-size: 14px;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .disk .pc img {
+        width: 350px;
+        size: 50px;
+    }
+
+    .title5 {
+        font-size: 20px;
+    }
+
+    .disk .pc .dmg {
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+
+    .info span {
+        font-size: 22px;
+    }
+
+    .phone .info2 {
+        font-size: 13px;
+    }
+
+    .but1 {
+        font-size: 0.9em;
+    }
+
+    .but2 {
+        font-size: 0.9em;
+    }
+
+    .logo2 {
+        width: 50px;
+        height: 50px;
+    }
+
+    .footer p {
+        font-size: 1em;
+    }
+
+    .footer .link a {
+        font-size: 1.7em;
+        padding: 0px;
+        justify-content: space-between;
+        margin-left: 17px;
+        margin-right: 17px;
+        color: rgba(0, 0, 0, 0.634);
+    }
+
+    .footer .link a:hover {
+        color: #8f1414;
+        transition: .3s;
+    }
+
+    .discripthion {
+        opacity: 0.5;
+    }
+}
+
+@media (max-width:641px) {
+    .disk .pc img {
+        width: 250px;
+        height: 250px;
+        size: 50px;
+    }
+    .title{
+        font-size: 17px;
+    }
+    .discripthion{
+        font-size: 14px;
+        display: flex;
+        flex-direction: column;
+    }
+    .lorem{
+        font-size: 14px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .dmg {
+        display: table-column;
+    }
+
+    .disk .pc .dmg {
+        margin-right: 30%;
+    }
+
+    .main-content h2 {
+        font-size: 0.8em;
+    }
+
+    .main-content h3 {
+        font-size: 1.4em;
+    }
+
+    .title5 {
+        font-size: 20px;
+    }
+
+    .disk .pc .dmg {
+        margin-left: 1px;
+        margin-right: 1px;
+    }
+
+    .info span {
+        font-size: 20px;
+    }
+
+    .phone .info2 {
+        font-size: 11px;
+    }
+
+    .but1 {
+        font-size: 0.8em;
+    }
+
+    .but2 {
+        font-size: 0.8em;
+    }
+
+    .logo2 {
+        width: 47px;
+        height: 47px;
+    }
+
+    .footer p {
+        font-size: 0.9em;
+    }
+
+    .footer .link a {
+        font-size: 1.4em;
+        padding: 0px;
+        justify-content: space-between;
+        margin-left: 14px;
+        margin-right: 14px;
+        color: rgba(0, 0, 0, 0.634);
+    }
+
+    .footer .link a:hover {
+        color: #8f1414;
+        transition: .3s;
+    }
+
+    .discripthion {
+        opacity: 0.5;
+    }
+
+}
+
+@media (max-width:492px) {
+    .dmg {
+        display: table-column;
+    }
+
+    .disk .pc .dmg {
+        margin-right: 30%;
+    }
+
+    .title {
+        font-size: 14px;
+    }
+    .discripthion{
+        font-size: 14px;
+        display: flex;
+        flex-direction: column;
+    }
+    .lorem{
+        font-size: 14px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .disk .pc img {
+        width: 50%;
+        size: 37px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    .main-content h2 {
+        font-size: 0.6em;
+    }
+
+    .main-content h3 {
+        font-size: 1em;
+    }
+
+    .title2 {
+        font-size: 18px;
+    }
+
+    .title5 {
+        font-size: 20px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    .disk .pc .dmg {
+        margin-left: 1px;
+        margin-right: 1px;
+    }
+
+    .info span {
+        font-size: 18px;
+    }
+
+    .phone .info2 {
+        font-size: 10px;
+    }
+
+    .but1 {
+        font-size: 0.7em;
+    }
+
+    .but2 {
+        font-size: 0.7em;
+    }
+
+    .logo2 {
+        width: 45px;
+        height: 45px;
+    }
+
+    .footer p {
+        font-size: 0.8em;
+    }
+
+    .footer .link a {
+        font-size: 1.4em;
+        padding: 0px;
+        justify-content: space-between;
+        margin-left: 13px;
+        margin-right: 13px;
+        color: rgba(0, 0, 0, 0.634);
+    }
+
+    .footer .link a:hover {
+        color: #8f1414;
+        transition: .3s;
+    }
+
+    .discripthion {
+        opacity: 0.6;
+    }
+}
+
+@media (max-width:430px) {
+    .logo {
+        width: 100%;
+    }
+
+    .title h2 {
+        font-size: 18px;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        margin: 0px;
+        padding-left: 20px;
+        padding-right: 50px;
+    }
+
+    .discripthion {
+        opacity: 0.8;
+        font-size: 14px;
+        display: flex;
+        padding: 5px;
+        padding-right: 5px;
+        justify-content: center;
+        text-align: center;
+        margin: 0px;
+    }
+
+    .but1 {
+        font-size: 0.8em;
+        margin-right: 30px;
+    }
+
+    .but2 {
+        font-size: 0.8em;
+        margin-right: 30px;
+    }
+
+    .nice {
+        font-size: 18px;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        opacity: 0.9;
+        margin: 0px;
+        padding-left: 20px;
+        padding-right: 50px;
+    }
+
+    .lorem {
+        opacity: 0.7;
+        font-size: 14px;
+        display: flex;
+        margin: 0px;
+        padding-left: 20px;
+        padding-right: 50px;
+    }
+
+    .disk {
+        width: 100%;
+        display: flex;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    .disk .pc .dmg .info span {
+        font-size: 20px;
+        opacity: 1;
+        width: 100%;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    .disk .pc img {
+        display: none
+    }
+
+    .title2 {
+        margin-left: 20%;
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 0px;
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .phone .info2 {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        font-size: 14px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        margin-right: 0px;
+        margin-left: 0px;
+        padding: 0px;
+        opacity: 0.7;
+    }
+
+    .title5 {
+        font-size: 20px;
+        text-align: center;
+        justify-content: center;
+        display: flex;
+        margin: 0px;
+        padding-bottom: 8px;
+        opacity: 0.8;
+    }
+
+    .info3 {
+        font-size: 15px;
+        opacity: 0.8;
+        justify-content: center;
+        text-align: center;
+        display: flex;
+        margin: 0px;
+    }
+
+    .card .info5 p {
+        opacity: 0.7;
+    }
+
+    .disk .pc .dmg {
+        margin-left: 0px;
+        margin-right: 0px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    .info span {
+        font-size: 15px;
+    }
+
+    .logo2 {
+        width: 43px;
+        height: 43px;
+    }
+
+    .footer p {
+        font-size: 0.7em;
+    }
+
+    .footer .link a {
+        font-size: 1.3em;
+        padding: 0px;
+        justify-content: space-between;
+        margin-left: 12px;
+        margin-right: 12px;
+        color: rgba(0, 0, 0, 0.634);
+    }
+
+    .footer .link a:hover {
+        color: #8f1414;
+        transition: .3s;
+    }
+
+    .title {
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 0px;
+        margin-left: 20%;
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 0px;
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+}
